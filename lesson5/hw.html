@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bilal.css">
+</head>
+<body>
+    
+<body onclick="initAudio()">
+    <div class="scanline"></div>
+    <div class="calculator">
+        <div class="brand">SYSTEM OVERRIDE v1.0</div>
+        <div class="display">
+            <div id="status">READY_TO_CALCULATE...</div>
+            <input type="text" id="screen" readonly placeholder="0">
+        </div>
+        <div class="grid">
+            <button class="special" onclick="clearAll()">CLR</button>
+            <button class="special" onclick="back()">DEL</button>
+            <button class="op" onclick="push('/')">/</button>
+            <button class="op" onclick="push('*')">×</button>
+
+            <button onclick="push('7')">7</button>
+            <button onclick="push('8')">8</button>
+            <button onclick="push('9')">9</button>
+            <button class="op" onclick="push('-')">-</button>
+
+            <button onclick="push('4')">4</button>
+            <button onclick="push('5')">5</button>
+            <button onclick="push('6')">6</button>
+            <button class="op" onclick="push('+')">+</button>
+
+            <button onclick="push('1')">1</button>
+            <button onclick="push('2')">2</button>
+            <button onclick="push('3')">3</button>
+            <button class="equal" onclick="result()">EXE</button>
+
+            <button class="zero" onclick="push('0')">0</button>
+            <button onclick="push('.')">.</button>
+        </div>
+    </div>
+
+    <script src="hw.js"></script>
+</body>
+</html>

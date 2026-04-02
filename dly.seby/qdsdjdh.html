@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="12.css">
+</head>
+<body>
+    <div class="calculator">
+        <!-- Жыйынтык чыгуучу экран -->
+        <input type="text" id="display" placeholder="0" readonly>
+
+        <div class="grid">
+            <!-- 1-катар -->
+            <button class="clear" onclick="clearDisplay()">AC</button>
+            <button class="operator" onclick="del()">DEL</button>
+            <button class="operator" onclick="append('%')">%</button>
+            <button class="operator" onclick="append('/')">÷</button>
+
+            <!-- 2-катар -->
+            <button onclick="append('7')">7</button>
+            <button onclick="append('8')">8</button>
+            <button onclick="append('9')">9</button>
+            <button class="operator" onclick="append('*')">×</button>
+
+            <!-- 3-катар -->
+            <button onclick="append('4')">4</button>
+            <button onclick="append('5')">5</button>
+            <button onclick="append('6')">6</button>
+            <button class="operator" onclick="append('-')">-</button>
+
+            <!-- 4-катар -->
+            <button onclick="append('1')">1</button>
+            <button onclick="append('2')">2</button>
+            <button onclick="append('3')">3</button>
+            <button class="operator" onclick="append('+')">+</button>
+
+            <!-- 5-катар -->
+            <button onclick="append('0')">0</button>
+            <button onclick="append('.')">.</button>
+            <button class="equal" onclick="calculate()">=</button>
+        </div>
+    </div>
+
+    
+
+
+
+
+    <script src="as.js"></script>
+</body>
+</html>

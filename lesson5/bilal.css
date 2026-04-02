@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+body {
+    background: #050505;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    font-family: 'Share Tech Mono', monospace;
+}
+
+/* Экрандагы сызыктар (Scanlines) */
+.scanline {
+    width: 100%;
+    height: 100px;
+    z-index: 10;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgba(0, 255, 65, 0.1) 50%, rgba(0, 0, 0, 0) 100%);
+    opacity: 0.1;
+    position: absolute;
+    bottom: 100%;
+    animation: scan 4s linear infinite;
+}
+
+@keyframes scan {
+    to { bottom: -100px; }
+}
+
+.calculator {
+    background: #0a0a0a;
+    border: 2px solid #00ff41;
+    padding: 25px;
+    border-radius: 5px;
+    box-shadow: 0 0 20px #00ff4166;
+    width: 350px;
+    position: relative;
+}
+
+.brand {
+    color: #00ff41;
+    font-size: 10px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.display {
+    background: #001a00;
+    padding: 15px;
+    border: 1px solid #00ff41;
+    margin-bottom: 20px;
+}
+
+#status {
+    color: #00ff41;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+#screen {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: #00ff41;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 32px;
+    text-align: right;
+    outline: none;
+    text-shadow: 0 0 10px #00ff41;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    background: #0d0d0d;
+    border: 1px solid #00ff4133;
+    color: #00ff41;
+    padding: 15px;
+    font-size: 18px;
+    font-family: 'Share Tech Mono', monospace;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #00ff41;
+    color: #000;
+    box-shadow: 0 0 15px #00ff41;
+}
+
+.op { color: #008f11; }
+.special { color: #ff3e3e; border-color: #ff3e3e33; }
+.equal { grid-row: span 2; background: #00ff4122; }
+.zero { grid-column: span 2; }

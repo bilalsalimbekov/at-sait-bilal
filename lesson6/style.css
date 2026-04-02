@@ -1,0 +1,52 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.container{
+width: 700px;
+padding: 20px;
+margin: 20px auto;
+border-radius: 4px;
+box-shadow: 0 2px 4px black;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+#input{
+    width: 60%;
+    padding: 8px;
+    border: 1px  solid gray;
+    border-radius: 4px;
+}
+button{
+    padding: 8px 16px;
+    background-color: blue;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    border: none;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+}
+ul li{
+    margin: 5px 0;
+    background-color: white;
+    border-radius: 4px;
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid gray;
+}

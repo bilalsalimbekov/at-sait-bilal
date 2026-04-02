@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>🚗 PRO Машина Дүкөнү Онлайн</h1>
+    <div class="filters">
+        <input type="text" id="searchBrand" placeholder="Марка издөө...">
+        <input type="number" id="minPrice" placeholder="Мин баа">
+        <input type="number" id="maxPrice" placeholder="Макс баа">
+        <select id="sortPrice">
+            <option value="">Сорттоо</option>
+            <option value="asc">Баасы өсүү</option>
+            <option value="desc">Баасы түшүү</option>
+        </select>
+        <select id="categoryFilter">
+            <option value="">Бардык категориялар</option>
+            <option value="Sedan">Седан</option>
+            <option value="SUV">SUV</option>
+            <option value="Crossover">Кроссовер</option>
+            <option value="Sport">Спорт</option>
+        </select>
+        <button id="filterBtn">Фильтр</button>
+        <div id="cartIndicator" class="cart-indicator">Корзина: 0</div>
+    </div>
+</header>
+
+<main>
+    <div class="car-container" id="carContainer"></div>
+
+    <div id="cartContainer" class="cart-container">
+        <h2>Сиздин Корзина</h2>
+        <div id="cartItems"></div>
+        <p id="totalPrice">Жалпы баа: $0</p>
+        <div id="paypal-button-container"></div>
+        <button id="closeCart">Жабуу</button>
+    </div>
+</main>
+
+    <script src="app.js"></script>
+</body>
+</html>

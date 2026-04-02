@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f0f8ff; }
+header { background:#2E8B57; color:white; text-align:center; padding:30px 10px; }
+nav { background:#3CB371; display:flex; justify-content:center; padding:15px 0; }
+nav a { color:white; text-decoration:none; margin:0 15px; font-weight:bold; transition:0.3s; }
+nav a:hover { color:#FFD700; }
+section { padding:40px 20px; max-width:900px; margin:0 auto; }
+.horse { border-radius:10px; background:white; box-shadow:0 4px 8px rgba(0,0,0,0.1); padding:20px; margin:20px 0; transition:0.3s; }
+.horse:hover { transform:translateY(-5px); box-shadow:0 8px 16px rgba(0,0,0,0.2); }
+.buy-button { background:#FF8C00; color:white; padding:10px 20px; border:none; border-radius:5px; cursor:pointer; font-weight:bold; transition:0.3s; }
+.buy-button:hover { background:#FFA500; }
+form input, form textarea { width:100%; padding:10px; margin:5px 0 15px 0; border:1px solid #ccc; border-radius:5px; }
+form button { background:#2E8B57; color:white; padding:10px 15px; border:none; border-radius:5px; cursor:pointer; }
+form button:hover { background:#3CB371; }
+footer { background:#2E8B57; color:white; text-align:center; padding:20px; margin-top:40px; }
